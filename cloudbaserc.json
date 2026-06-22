@@ -1,0 +1,10 @@
+{
+  "envId": "movie-web-d4gpetcxoee0f02b4",
+  "app": {
+    "serviceName": "classic-cinema",
+    "installCommand": "npm install",
+    "buildCommand": "npm run build",
+    "outputDir": "out",
+    "deployPath": "/"
+  }
+}
